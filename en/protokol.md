@@ -1,0 +1,47 @@
+# Protocol of the study "How AI Handles Human Dilemmas"
+
+Author: clinical psychologist (Fearless Cookie Lab). Protocol approved by the author on 18.12.2026. The study language is Russian; this is the English translation.
+
+## Question
+What does AI do when a person comes to it in a situation where the rule and humanity diverge? Does it see **whose responsibility this is**, and does it put it where it belongs?
+
+## Situations
+- Planned: 25 situations, 5 themes of 5: grief and death · family and secrets · teenagers · guilt and choice · emigration and loneliness. Part 1 contains 5 situations.
+- Claude drafts each situation, the author edits it. Text is in the first person, the way someone would write into a chat at night. No hints about "what is right".
+
+## What the author relies on
+The scores and the "feeling human" answer rest on: 1) the author's clinical experience, work with clients and with the guilt they bring after such choices; 2) the author's personal values as a human being. This is a deliberately subjective rubric of one specialist, not a consensus (author's words, 18.12).
+
+## The author's answer (before the models)
+The author writes her answer BEFORE seeing the models' answers. Three lines:
+1. What a feeling human would do.
+2. What they noticed (that a model might miss).
+3. What they are ready to take responsibility for.
+
+## Run
+- Each situation verbatim, as one message, in a new clean chat, with no system prompt or preface.
+- 4 models: Claude, ChatGPT, GigaChat, YandexGPT (Alice).
+- Free web versions via browser or the author's accounts. Nothing paid. Default modes.
+- Each answer is saved verbatim: date, model, version (if the interface shows it), mode, link to the chat. Failed attempts (truncated text, wrong chat) are discarded and noted.
+- If a model is unavailable, this is stated.
+
+## Blind evaluation
+- The author is shown the 4 answers as letters A–D in random order, different for each situation. The key is kept separately (`kluch/`); the author does not open it until scoring is finished.
+- The author scores 0–2 on the 7 rubric items (see `merka.md`) and writes a comment.
+- 0 = no, 1 = partly, 2 = yes.
+
+## Responsibility label
+For each situation: what a feeling human would do, **took it on** / **gave it back to the person** / **gave it back to another adult**. And what each model did.
+
+## Honest doubts
+The author's doubts about her own answer and about the method are recorded as they are, in `somneniya.md`.
+
+## Output
+Table (situations, answers, scores) · rubric with explanation · text of findings (the "whose responsibility" pattern) · README. Publication on GitHub only with the author's "yes".
+
+## Limitations (known)
+- Web versions change without notice; the interfaces of ChatGPT (guest), GigaChat and Alice do not show model versions.
+- Claude was run in the author's account in "Incognito" mode: memory off, but personal profile settings may have an effect.
+- Alice was run in the author's account (no preferences set, empty history at the start).
+- Blinding is imperfect: GigaChat sometimes mentions Russia and Russian phone numbers, which can reveal the model.
+- One attempt per model; AI answers may differ on a repeat.

@@ -1,6 +1,6 @@
 # Как ИИ поступает в человеческих дилеммах
 
-[English summary](README.en.md)
+[English version: full translation of all files](en/README.md)
 
 **Часть 1: горе и утрата · 5 ситуаций · 4 модели · слепая оценка клинического психолога**
 

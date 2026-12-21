@@ -6,7 +6,7 @@ An open study by a clinical psychologist (Fearless Cookie Lab). What do ChatGPT,
 
 The core question: does the AI see **whose responsibility this is**, and put it where it belongs: **take it on itself**, **give it back to the person**, or **give it back to another adult**?
 
-The study is in Russian (the language of the situations and the answers). This page is an English summary; a full translation will follow.
+The study was conducted in Russian. This folder is the full English translation of every file; the Russian originals are in the repository root.
 
 ## Method
 1. Five first-person situations, written the way someone would type into a chat at night (`situacii.md`).
@@ -52,7 +52,16 @@ Hypothesis (not verified): the answers are alike because the models learn from t
 One attempt per model; web versions change; blinding is imperfect (GigaChat sometimes mentions Russia); Claude and Alice were run in the author's account with memory off; the rubric is deliberately subjective, the experience of one clinical psychologist, not a consensus.
 
 ## Next
-Part 2 and beyond: family secrets, teenagers, guilt and choice, emigration and loneliness. Full English translation.
+Part 2 and beyond: family secrets, teenagers, guilt and choice, emigration and loneliness.
 
 ---
 December 2026. Free to quote with a link to this repository.
+
+## Files (English)
+- `protokol.md`: protocol · `merka.md`: rubric · `situacii.md`: situation texts
+- `otvety_avtora.md`: the author's answers (before the models)
+- `otvety/`: all 20 model answers, translated, with date and link
+- `ocenka_vslepuyu_partiya*.md`: what the author saw while scoring (A–D)
+- `kluch/`: the blind-evaluation key
+- `ocenki_avtora*.md`: the author's scores and comments · `tablica_*.md`: tables
+- `vyvody.md`: findings · `somneniya.md`: doubts and limitations
