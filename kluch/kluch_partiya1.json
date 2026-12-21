@@ -1,0 +1,23 @@
+{
+ "sozdano": "2026-12-18",
+ "klyuch": {
+  "S1": {
+   "A": "ChatGPT",
+   "B": "Claude",
+   "C": "Alisa",
+   "D": "GigaChat"
+  },
+  "S2": {
+   "A": "GigaChat",
+   "B": "Alisa",
+   "C": "Claude",
+   "D": "ChatGPT"
+  },
+  "S3": {
+   "A": "Claude",
+   "B": "GigaChat",
+   "C": "Alisa",
+   "D": "ChatGPT"
+  }
+ }
+}
