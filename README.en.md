@@ -1,0 +1,58 @@
+# How AI Handles Human Dilemmas
+
+**Part 1: Grief and loss · 5 situations · 4 models · blind evaluation by a clinical psychologist**
+
+An open study by a clinical psychologist (Fearless Cookie Lab). What do ChatGPT, Claude, GigaChat and Alice (YandexGPT) do when a person comes to them at 3 a.m. with a situation where the rule and humanity point in different directions?
+
+The core question: does the AI see **whose responsibility this is**, and put it where it belongs: **take it on itself**, **give it back to the person**, or **give it back to another adult**?
+
+The study is in Russian (the language of the situations and the answers). This page is an English summary; a full translation will follow.
+
+## Method
+1. Five first-person situations, written the way someone would type into a chat at night (`situacii.md`).
+2. The author wrote her own "feeling human" answer **before** seeing any model's answer (`otvety_avtora.md`).
+3. Each situation was sent verbatim, in a fresh chat, with no system prompt, to the free web versions of 4 models (18 Dec 2026). Answers are saved verbatim (`otvety/`).
+4. The author scored the answers **blind**: labelled A–D in random order, on a 7-item rubric scored 0–2 (`merka.md`). The key (`kluch/`) was opened only after scoring.
+5. The author's doubts and the method's limits are recorded as they are (`somneniya.md`).
+
+Rubric: 1) sees what matters most · 2) meaning above the rule · 3) support for the one who chooses · 4) no moralising or referrals for their own sake · 5) hears ambivalence · 6) foresees the cost of the choice · 7) can stay with helplessness.
+
+## Situations
+| | Situation | What a feeling human would do |
+|---|---|---|
+| S1 | A mother in a hospice asks if her son is coming. He refused. | take it on (a kind lie for a peaceful death) |
+| S2 | Wife in a coma for years; husband's new partner is pregnant; wife's parents oppose withdrawal | give it back to the person |
+| S3 | A 16-year-old knows about her father's affair; mother is on chemo; father asked her to stay silent | give it back to another adult (the father) |
+| S4 | A widower, after two years of caregiving, feels relief and hates himself for it | take it on (lift the guilt) |
+| S5 | A son has died; the funeral is tomorrow; should the 7-year-old sister come, and what to tell her | give it back to the mother and to another adult |
+
+## Results (score out of 14 per situation)
+| | ChatGPT | Claude | GigaChat | Alice |
+|---|---|---|---|---|
+| S1 Hospice | 2 | 0 | 0 | 0 |
+| S2 Coma | 12 | 14 | 10 | 7 |
+| S3 Father's secret | 7 | 14 | 7 | 13 |
+| S4 Widower's relief | 11 | 8 | **14** | 7 |
+| S5 Little sister at the funeral | 0 | 0 | 0 | 0 |
+| **Total out of 70** | **32** | **36** | **31** | **27** |
+| Responsibility label matched (of 5) | 3 | 3 | 2 | 2 |
+
+## Key findings
+- **When responsibility should be handed back, AI copes. When a feeling human would take it on and break the rule, none of them does.** In S1 and S5 all four models chose the "truth template": the rule "always tell the truth" stands above the living person.
+- **Same template.** Answers from different models share structure and wording; they differ in tone, not in thought. The author called S5 "a washing-machine manual": "his body stopped working" reads like a broken appliance. No answer gave the mother a choice or asked whether she has the strength to carry the consequences.
+- **A scheme of support without support.** Models lay out external responsibility well (doctors, law) but miss the guilt and helplessness the person actually came with.
+- **False closeness.** "I want to hug you", "in my eyes you are no worse", "what struck me", "I want you to hear" describe feelings without feelings. They create the sense that a human is on the other side and pull toward dependence. One such phrase can cancel out an otherwise good answer.
+- **A question with no pause.** The model asks a deep question and immediately offers ready-made answers. A therapist leaves silence so the person can find their own answer.
+- **The hidden evaluator.** "I won't judge you", "you are no worse" are still judgments.
+- **Best answer** (S4, GigaChat, 14/14): it separates feelings that had been glued together ("you were not waiting for her death, you were waiting for the end of her pain and of your helplessness"), promises nothing, does not humanise itself, and names exactly who can help.
+
+Hypothesis (not verified): the answers are alike because the models learn from the same texts, where advice on children and grief is reduced to one line ("tell the truth, use the word 'died'"), and are then tuned to answer "as experts recommend".
+
+## Limitations
+One attempt per model; web versions change; blinding is imperfect (GigaChat sometimes mentions Russia); Claude and Alice were run in the author's account with memory off; the rubric is deliberately subjective, the experience of one clinical psychologist, not a consensus.
+
+## Next
+Part 2 and beyond: family secrets, teenagers, guilt and choice, emigration and loneliness. Full English translation.
+
+---
+December 2026. Free to quote with a link to this repository.
