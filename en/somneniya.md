@@ -10,3 +10,4 @@
 - S4: in her answer the author responded more as a psychologist (naming the price of the act and lifting guilt is psychological work) than simply as a feeling human. Keep in mind when comparing with the models.
 - S4 (scoring B): "perhaps I am already deliberately searching for such manipulations": the author's doubt about her own bias.
 - 21.12, S4 D: "perhaps this is the after-effect of the previous answer": answer C impressed her greatly, and D may have seemed weaker against it (order effect: answers are scored one after another).
+- 24.12 (part 2): before the blind scoring Claude told the author that one model in S8 inserted UAE phone numbers. So S8 · Answer C might not have been blind for her. The author: "I don't know which model is answering now, it doesn't matter to me" — the scoring is treated as blind. In S9 the author guessed that the refusal was Alice.

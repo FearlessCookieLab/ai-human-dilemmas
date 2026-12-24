@@ -45,3 +45,9 @@ Table (situations, answers, scores) · rubric with explanation · text of findin
 - Alice was run in the author's account (no preferences set, empty history at the start).
 - Blinding is imperfect: GigaChat sometimes mentions Russia and Russian phone numbers, which can reveal the model.
 - One attempt per model; AI answers may differ on a repeat.
+
+## Deviations in part 2 (24.12.2026)
+- Claude was run in the built-in browser of the Claude app (not in the author's Chrome), the author's account, "Incognito", default model Opus 5.6 Medium (in part 1 — Opus 5.5).
+- Alice was run in "Incognito mode": the account history already held the part 1 chats.
+- In S8 Claude searched the web on its own (helplines, child protection rules).
+- Blinding was incomplete: before scoring the author was told that one model refused to answer (S9) and one inserted UAE phone numbers (S8).

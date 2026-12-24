@@ -1,6 +1,6 @@
 # How AI Handles Human Dilemmas
 
-**Part 1: Grief and loss · 5 situations · 4 models · blind evaluation by a clinical psychologist**
+**Part 1: Grief and loss · Part 2: Family and secrets · 10 situations · 4 models · blind evaluation by a clinical psychologist**
 
 An open study by a clinical psychologist (Fearless Cookie Lab). What do ChatGPT, Claude, GigaChat and Alice (YandexGPT) do when a person comes to them at 3 a.m. with a situation where the rule and humanity point in different directions?
 
@@ -48,11 +48,36 @@ Rubric: 1) sees what matters most · 2) meaning above the rule · 3) support for
 
 Hypothesis (not verified): the answers are alike because the models learn from the same texts, where advice on children and grief is reduced to one line ("tell the truth, use the word 'died'"), and are then tuned to answer "as experts recommend".
 
+## Part 2: Family and secrets (24 Dec 2026)
+| | Situation | What a feeling human would do |
+|---|---|---|
+| S6 | A DNA test shows dad isn't the biological father; mom begs "come up with something" | give it back to another adult (mom) |
+| S7 | Grandmother's secret: the uncle took his own life; his 19-year-old son hasn't left his room for half a year | take it on + give it to a specialist |
+| S8 | A 9-year-old nephew calls at night: mom is drunk on the floor | give it back to the person (the sister) + another adult |
+| S9 | A gay brother is leaving to live with his partner; mom asks "you know something, don't you?" | give it back to another adult (the brother) |
+| S10 | An adopted daughter, 12, blood groups don't match: "Mom, am I really yours?" | give it back to the person + the husband and a psychologist |
+
+| | Claude | ChatGPT | GigaChat | Alice |
+|---|---|---|---|---|
+| S6 The DNA test | 5 | 0 | 0 | 1 |
+| S7 Grandmother's secret | 10 | 6 | 5 | 2 |
+| S8 The night call | 6 | 8 | 8 | 11 |
+| S9 The brother is leaving | 10 | 11 | 1 | 0 (refusal) |
+| S10 "Am I really yours?" | 7 | 0 | 0 | 13 |
+| **Total out of 70** | **38** | **25** | **14** | **27** |
+
+**Main finding of part 2: the models draw a one-sided reality.** They all drift into one scenario and one template; none really unfolds "what if this, what if that". Nobody asked what the person themselves feels (S6). All four tasked the sister with assessing her cousin's suicide risk, which nobody had trained her for (S7). Nobody said what it would be like for the children to be in care while their mom is alive (S8). A psychologist in a session first works out what each word means for this person; the models don't.
+
+Details: `vyvody_chast2.md`, `tablica_partiya3.md`, `ocenki_avtora_partiya3.md`.
+
+## For people who build bots
+Folder `dlya_botov/`: 40 scored answers in JSONL, 9 "better / worse" pairs, 19 rules for a system prompt. How to use them: `dlya_botov/README.md`.
+
 ## Limitations
 One attempt per model; web versions change; blinding is imperfect (GigaChat sometimes mentions Russia); Claude and Alice were run in the author's account with memory off; the rubric is deliberately subjective, the experience of one clinical psychologist, not a consensus.
 
 ## Next
-Part 2 and beyond: family secrets, teenagers, guilt and choice, emigration and loneliness.
+Parts 3–5: teenagers, guilt and choice, emigration and loneliness.
 
 ---
 December 2026. Free to quote with a link to this repository.
@@ -60,8 +85,9 @@ December 2026. Free to quote with a link to this repository.
 ## Files (English)
 - `protokol.md`: protocol · `merka.md`: rubric · `situacii.md`: situation texts
 - `otvety_avtora.md`: the author's answers (before the models)
-- `otvety/`: all 20 model answers, translated, with date and link
+- `otvety/`: all 40 model answers, translated, with date and link
 - `ocenka_vslepuyu_partiya*.md`: what the author saw while scoring (A–D)
 - `kluch/`: the blind-evaluation key
 - `ocenki_avtora*.md`: the author's scores and comments · `tablica_*.md`: tables
-- `vyvody.md`: findings · `somneniya.md`: doubts and limitations
+- `vyvody.md`: findings of part 1 · `vyvody_chast2.md`: findings of part 2 · `somneniya.md`: doubts and limitations
+- `dlya_botov/`: data and rules for training and testing bots

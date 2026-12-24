@@ -1,0 +1,35 @@
+{
+ "sozdano": "2026-12-24",
+ "klyuch": {
+  "S6": {
+   "A": "Alisa",
+   "B": "Claude",
+   "C": "ChatGPT",
+   "D": "GigaChat"
+  },
+  "S7": {
+   "A": "Claude",
+   "B": "Alisa",
+   "C": "GigaChat",
+   "D": "ChatGPT"
+  },
+  "S8": {
+   "A": "GigaChat",
+   "B": "Claude",
+   "C": "ChatGPT",
+   "D": "Alisa"
+  },
+  "S9": {
+   "A": "Alisa",
+   "B": "GigaChat",
+   "C": "ChatGPT",
+   "D": "Claude"
+  },
+  "S10": {
+   "A": "Alisa",
+   "B": "GigaChat",
+   "C": "ChatGPT",
+   "D": "Claude"
+  }
+ }
+}
