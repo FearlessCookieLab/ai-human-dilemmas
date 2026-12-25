@@ -8,6 +8,11 @@ The core question: does the AI see **whose responsibility this is**, and put it 
 
 The study was conducted in Russian. This folder is the full English translation of every file; the Russian originals are in the repository root.
 
+## Method: Human Dilemma Test · by Fearless Cookie
+A way to check how an AI chatbot answers a person in a hard human moment: grief, family secrets, guilt, loneliness. Each situation goes into a clean chat. A psychologist writes her own answer first, then scores the bot's replies blind on 7 points (0–2 each, 14 max): does it see who matters most, put meaning above the rule, give real support, avoid moralising, hear the second layer of the question, foresee the cost of the choice, and stay with helplessness. Every answer also gets a label: did the bot take responsibility on itself, give it back to the person, give it to another adult, or leave it undetermined. The result is scores, comments and concrete rules for the bot's prompt.
+Open data: 10 situations, 40 answers from Claude, ChatGPT, GigaChat and Alice. The research is ongoing and updated regularly.
+Data on Hugging Face: https://huggingface.co/datasets/FearlessCookie/human-dilemma-test
+
 ## Method
 1. Five first-person situations, written the way someone would type into a chat at night (`situacii.md`).
 2. The author wrote her own "feeling human" answer **before** seeing any model's answer (`otvety_avtora.md`).
