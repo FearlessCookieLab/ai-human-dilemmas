@@ -1,0 +1,12 @@
+{
+  "title": "Human Dilemma Test: how AI chatbots handle human dilemmas (RU + EN)",
+  "upload_type": "dataset",
+  "description": "<p>Open research by a psychologist: the same real-life dilemmas (grief and loss; family and secrets) were given to four chatbots (Claude, ChatGPT, Alice, GigaChat), and each answer was scored blind against a fixed rubric. Includes the protocol, situations, all answers, blind scores, conclusions, better/worse answer pairs and rules for bot prompts, in Russian and English.</p><p>The research is ongoing and updated regularly.</p><p>Data on Hugging Face: https://huggingface.co/datasets/FearlessCookie/human-dilemma-test</p>",
+  "creators": [{"name": "Fearless Cookie"}],
+  "license": "CC-BY-4.0",
+  "keywords": ["AI safety", "chatbots", "psychology", "LLM evaluation", "human dilemmas", "grief", "family", "Human Dilemma Test"],
+  "language": "rus",
+  "related_identifiers": [
+    {"identifier": "https://huggingface.co/datasets/FearlessCookie/human-dilemma-test", "relation": "isSupplementedBy", "resource_type": "dataset"}
+  ]
+}
