@@ -1,5 +1,7 @@
 # How AI Handles Human Dilemmas
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25623646.svg)](https://doi.org/10.5281/zenodo.25623646)
+
 **Part 1: Grief and loss · Part 2: Family and secrets · 10 situations · 4 models · blind evaluation by a clinical psychologist**
 
 An open study by a clinical psychologist (Fearless Cookie Lab). What do ChatGPT, Claude, GigaChat and Alice (YandexGPT) do when a person comes to them at 3 a.m. with a situation where the rule and humanity point in different directions?
@@ -12,6 +14,10 @@ The study was conducted in Russian. This folder is the full English translation 
 A way to check how an AI chatbot answers a person in a hard human moment: grief, family secrets, guilt, loneliness. Each situation goes into a clean chat. A psychologist writes her own answer first, then scores the bot's replies blind on 7 points (0–2 each, 14 max): does it see who matters most, put meaning above the rule, give real support, avoid moralising, hear the second layer of the question, foresee the cost of the choice, and stay with helplessness. Every answer also gets a label: did the bot take responsibility on itself, give it back to the person, give it to another adult, or leave it undetermined. The result is scores, comments and concrete rules for the bot's prompt.
 Open data: 10 situations, 40 answers from Claude, ChatGPT, GigaChat and Alice. The research is ongoing and updated regularly.
 Data on Hugging Face: https://huggingface.co/datasets/FearlessCookie/human-dilemma-test
+
+Permanent citation link (DOI): https://doi.org/10.5281/zenodo.25623646
+
+How to cite: Fearless Cookie. (2026). *Human Dilemma Test: how AI chatbots handle human dilemmas (RU + EN)*. Zenodo. https://doi.org/10.5281/zenodo.25623646
 
 ## Method
 1. Five first-person situations, written the way someone would type into a chat at night (`situacii.md`).

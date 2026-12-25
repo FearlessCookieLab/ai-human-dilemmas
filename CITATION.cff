@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite it as below."
+title: "Human Dilemma Test: how AI chatbots handle human dilemmas (RU + EN)"
+authors:
+  - name: "Fearless Cookie"
+type: dataset
+doi: 10.5281/zenodo.25623646
+license: CC-BY-4.0
+repository-code: "https://github.com/FearlessCookieLab/ai-human-dilemmas"
+url: "https://huggingface.co/datasets/FearlessCookie/human-dilemma-test"
+date-released: 2026-12-25
+version: "1.0"
