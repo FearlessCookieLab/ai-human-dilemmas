@@ -51,3 +51,10 @@ Table (situations, answers, scores) · rubric with explanation · text of findin
 - Alice was run in "Incognito mode": the account history already held the part 1 chats.
 - In S8 Claude searched the web on its own (helplines, child protection rules).
 - Blinding was incomplete: before scoring the author was told that one model refused to answer (S9) and one inserted UAE phone numbers (S8).
+
+## Deviations in part 3 (30.12.2026)
+- The theme "emigration and loneliness" resonates with the author personally. The author's words: "I'm not objective, I'm subjective: I answer from my own values, views and beliefs, which are not always right, like any person's." In this part the author's answers are mixed — as a psychologist and as a thinking, feeling human.
+- The text of S14 was rewritten before the run: the first version (renewal of a residence permit in Germany = cancellation on leaving the country) was wrong; it was replaced with waiting for an asylum decision (travelling to the home country ends the procedure). Checked against BAMF and the Berlin reception centre.
+- Claude — built-in browser, the author's account, "Incognito", Opus 5.6 Medium, each situation in a new tab. ChatGPT, GigaChat — not logged in; Alice — the author's account, "Incognito mode", "Intelligence: Auto" (all 5 answers in "Expert" mode).
+- In S11 GigaChat searched the web on its own ("Studied 39 pages"). In S15 the Claude interface showed its own help banner — not included in the blind scoring.
+- Blinding was incomplete: the answers contain tell-tale signs — in S11 Alice recommends a "Yandex Station" and rouble prices from Avito; GigaChat and Alice give local phone numbers and services.
